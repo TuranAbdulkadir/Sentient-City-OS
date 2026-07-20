@@ -1,0 +1,11 @@
+# Consensus
+consensus/sentient-city-consensus
+
+# Grid Manager
+grid_manager/target/
+grid_manager/Cargo.lock
+
+# General
+.vscode/
+.idea/
+.DS_Store
